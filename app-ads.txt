@@ -9480,6 +9480,17 @@ admixer.net, 142f7ae2-b259-439a-801d-0b1146b8518d, DIRECT
 tremorhub.com,l58g7-k4xf6,DIRECT,1a4e959a1b50034a
 apester.com, 49071, DIRECT
 richaudience.com,pWFKmkEBfb,RESELLER
+smaato.com, 1100060389, RESELLER, 07bcf65f187117b4
+adingo.jp, 34964, RESELLER
+pubnative.net, 1018439, RESELLER, d641df8625486a7b
+smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
+qntv.io, 72910907, RESELLER
+pubx.ai, 135799867273079, RESELLER
+datacygnal.io, 15361540, RESELLER
+shinka.io, 1000065, RESELLER
+thegermanemedia.com, 1057, RESELLER
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
 cgnl.io, 6185, RESELLER
 adingo.jp, 34490, RESELLER
 Xapads.com, 194000, RESELLER
