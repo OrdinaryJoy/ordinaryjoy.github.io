@@ -9259,6 +9259,18 @@ adingenious.com, 70392, RESELLER
 oko.uk, a4eb11dd-9bc5-4d77-9877-71f69dcfc08f, DIRECT, b3511ffcafb23a32
 rubiconproject.com, 27026, RESELLER, 0bfd66d529a55807
 copper6.com, 766156, RESELLER
+smaato.com, 1100060389, RESELLER, 07bcf65f187117b4
+adingo.jp, 34964, RESELLER
+pubnative.net, 1018439, RESELLER, d641df8625486a7b
+smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
+qntv.io, 72910907, RESELLER
+pubx.ai, 135799867273079, RESELLER
+datacygnal.io, 15361540, RESELLER
+shinka.io, 1000065, RESELLER
+thegermanemedia.com, 1057, RESELLER
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
+sharethrough.com, 6058, RESELLER, 060d053dcf45cbf3
 triplelift.com, 14819-EB, RESELLER, 6c33edb13117fd86
 risecodes.com, 6124caed9c7adb0001c028d8, RESELLER
 lijit.com, 480816, RESELLER, fafdf38b16bf6b2b
